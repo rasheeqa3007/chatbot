@@ -1,23 +1,23 @@
 export const KNOWLEDGE_DOMAIN = {
   overview: {
-    name: "Achariya college od engineering technology",
-    location: "Puducherry",
+    name: "ACHARIYA COLLEGE OF ENGINEERING TECNOLOGY",
+    location: "PONDICHERRY",
     vision: "To create industry-ready professionals",
     mission: "Quality education with innovation",
     accreditation: "NAAC A+",
-    affiliation: "Pondicherry University"
+    affiliation: "PONDICHERRY UNIVERSITY"
   },
 
   courses: {
-    ug: ["B.Tech CSE", "B.Tech ECE", "B.Tech IT"],
-    pg: ["M.Tech", "MCA", "M.Sc"],
-    diploma: ["Diploma in Mechanical", "Diploma in EEE"]
+    ug: ["CSE", "AI&DS", "EEE", "ECE", "Robotics and Automation", "IT"],
+    pg: ["M.Tech", "MBA"],
+
   },
 
   duration: {
     ug: "4 Years",
     pg: "2 Years",
-    diploma: "3 Years"
+
   },
 
   eligibility: {
@@ -27,14 +27,14 @@ export const KNOWLEDGE_DOMAIN = {
   },
 
   admissions: {
-    process: "Merit-based",
+    process: ["CENTAC quota", "Management quota"],
     application: "Online",
     documents: ["Mark Sheets", "ID Proof", "Photos"],
     dates: "June – August"
   },
 
   fees: {
-    ug: "₹90,000 per year",
+    ug: "₹25,000 (CENTAC quota) for all courses",
     pg: "₹70,000 per year",
     diploma: "₹50,000 per year"
   },
@@ -50,10 +50,10 @@ export const KNOWLEDGE_DOMAIN = {
   },
 
   contact_info: {
-    phone: "+91 98765 43210",
-    email: "info@abccollege.edu",
-    website: "www.abccollege.edu",
-    address: "Chennai, Tamil Nadu"
+    phone: " 0413-2358009",
+    email: "admission.acet@achariya.org",
+    website: "https://acet.edu.in/",
+    address: "PONDICHERRY"
   }
 };
 
